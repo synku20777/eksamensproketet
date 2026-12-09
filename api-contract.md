@@ -27,7 +27,7 @@ In the move and departure URLs, `sow-231` is Bella’s ID. `231` is her displaye
 Show the Danish `message`. If the reply also has `fieldErrors`, show those next to the named inputs. For example, a full pen returns **409** with this reply:
 
 ```json
-{"error":{"code":"PEN_FULL","message":"Sti CO2 er fuld.","fieldErrors":{"toPenId":"Vælg en sti med ledig plads."}}}
+{"error":{"code":"PEN_FULL","message":"Sti F01 er fuld.","fieldErrors":{"toPenId":"Vælg en sti med ledig plads."}}}
 ```
 
 If you get `AUTH_REQUIRED`, show login. If a sow or pen has changed or disappeared, a pen has filled up, or the connection drops during a change, load `GET /api/farm` again before retrying. Keep the last confirmed placement until the server confirms the move.
@@ -43,6 +43,6 @@ If you get `AUTH_REQUIRED`, show login. If a sow or pen has changed or disappear
 - **422** `VALIDATION_ERROR` identifies missing or invalid fields. `INVALID_INVITE` covers expired, used, or invalid employee invites. `MOVE_NOT_ALLOWED` covers a forbidden barn transition, and `SAME_PEN` covers moving back into the same pen.
 - **500** `INTERNAL_ERROR` means the server could not complete the request.
 
-Login and signup set an HTTP-only cookie. Send `Content-Type: application/json` with a JSON body. Logout has no response body to parse. The server checks available space and saves the change together so two people cannot take the last place at once. The movement rules are tracked in [ticket #3](https://github.com/synku20777/eksamensproketet/issues/3). The desktop **redact** placeholder and the custom farm setup controls are outside this contract.
+Login and signup set an HTTP-only cookie. Send `Content-Type: application/json` with a JSON body. Logout has no response body to parse. The server checks available space and saves the change together so two people cannot take the last place at once. See the [business rules](./business-rules.md) for allowed moves and mock examples. The desktop **redact** placeholder and the custom farm setup controls are outside this contract.
 
 </details>

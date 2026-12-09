@@ -10,9 +10,12 @@
     { "id": "pen-g01", "barnId": "b1", "code": "G01", "capacity": 4 },
     { "id": "pen-l01", "barnId": "b2", "code": "L01", "capacity": 4 },
     { "id": "pen-co2", "barnId": "b3", "code": "CO2", "capacity": 4 },
-    { "id": "pen-f01", "barnId": "b4", "code": "F01", "capacity": 1 }
+    { "id": "pen-f01", "barnId": "b4", "code": "F01", "capacity": 1 },
+    { "id": "pen-f02", "barnId": "b4", "code": "F02", "capacity": 1 }
   ],
   "sows": [
-    { "id": "sow-231", "tag": "231", "name": "Bella", "ageYears": 2, "penId": "pen-l01" }
+    { "id": "sow-231", "tag": "231", "name": "Bella", "ageYears": 2, "penId": "pen-l01" },
+    { "id": "sow-230", "tag": "0230", "name": "Freja", "ageYears": 1, "penId": "pen-g01" },
+    { "id": "sow-261", "tag": "261", "name": "Luna", "ageYears": 3, "penId": "pen-f01" }
   ]
 }
