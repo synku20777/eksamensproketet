@@ -1,0 +1,18 @@
+{
+  "farm": { "id": "farm-1", "name": "Sofarm Nord" },
+  "barns": [
+    { "id": "b1", "type": "gilt", "name": "Gyltestald" },
+    { "id": "b2", "type": "breeding", "name": "Løbsstald" },
+    { "id": "b3", "type": "gestation", "name": "Drægtighedsstald" },
+    { "id": "b4", "type": "farrowing", "name": "Farestald" }
+  ],
+  "pens": [
+    { "id": "pen-g01", "barnId": "b1", "code": "G01", "capacity": 4 },
+    { "id": "pen-l01", "barnId": "b2", "code": "L01", "capacity": 4 },
+    { "id": "pen-co2", "barnId": "b3", "code": "CO2", "capacity": 4 },
+    { "id": "pen-f01", "barnId": "b4", "code": "F01", "capacity": 1 }
+  ],
+  "sows": [
+    { "id": "sow-231", "tag": "231", "name": "Bella", "ageYears": 2, "penId": "pen-l01" }
+  ]
+}
