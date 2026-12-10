@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0; 
+    padding: 0;
+}
+
+:root {
+    /*buttons*/
+    --button-primary-color: rgba(48, 188, 81, 0.7);
+    --button-primary-color-hover: rgba(45, 169, 74, 0.7);
+
+    --button-secondary-color: rgba(249, 205, 55, 0.7);
+    --button-secondary-color-hover: rgba(247, 193, 46, 0.7);
+
+    --button-tertiary-color: rgba(255, 112, 17, 0.7);
+    --button-tertiary-color-hover: rgba(230, 92, 0, 0.7);
+
+/* Glass effekt til container */
+    --glass-background: rgba(255, 255, 255, 0.1);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.2);
+    --glass-box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    --glass-blur: blur(12px);
+
+/* Glass effekt til knapper */
+    --glass-button-background: rgba(255, 255, 255, 0.08);
+    --glass-button-border: rgba(255, 255, 255, 0.1);
+    --glass-button-box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    --glass-button-blur: blur(8px);
+
+/*generel info*/
+    --content-max-width: 1200px;
+
+
+/*font*/
+    --font-family: 'Slabo 27px', serif;
+}
+
+
+
+
+
+body {
+    margin: 0;
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.5), 
+            rgba(0, 0, 0, 0.5)
+        ), url("img/green-wheat-field-sunrise.jpg");
+    
+    background-size: cover; 
+    background-position:center; 
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: var(--font-family);
+}
+
+
+
+
+.container {
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 20px;
+    max-width: var(--content-max-width);
+}
+
+
+/*Buttons*/
+.btn {
+    font-family: var(--font-family);
+    background: var(--glass-button-background);
+    border: 1px solid var(--glass-button-border);
+    box-shadow: var(--glass-button-box-shadow);
+    backdrop-filter: var(--glass-button-blur);
+    -webkit-backdrop-filter: var(--glass-button-blur);
+    border-radius: 3px;
+    padding: 5px 10px;
+    transition: 0.3s ease;
+    
+}
+.btn:focus {
+    outline: 1.2px solid rgb(0, 0, 0);
+   
+}
+.btn:hover {
+    transform: translateY(-0.5px);
+}
+.btn-primary {
+    background-color: var(--button-primary-color);
+    color: black;
+}
+.btn-primary:hover {
+    background-color: var(--button-primary-color-hover);
+    color: black;
+}
+.btn-secondary {
+    background-color: var(--button-secondary-color);
+    color: black;
+}
+.btn-secondary:hover {
+    background-color: var(--button-secondary-color-hover);
+    color: black;
+}
+.btn-tertiary {
+    background-color: var(--button-tertiary-color);
+    color: black;
+}
+.btn-tertiary:hover {
+    background-color: var(--button-tertiary-color-hover);
+    color: black;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
