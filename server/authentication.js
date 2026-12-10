@@ -47,6 +47,20 @@ class Authentication {
     this.activeTokens.delete(token);
   }
 
+  // Use the browser's session cookie to find the signed-in account.
+  getRequestUser(req) {
+    const cookies = (req.headers.cookie || "").split(";");
+    for (const cookie of cookies) {
+      const part = cookie.trim();
+      if (part.startsWith("session=")) {
+        const token = part.slice("session=".length);
+        const userId = this.getUserId(token);
+        if (userId) return this.userManager.findById(userId);
+        return;
+      }
+    }
+  }
+
   logout(token) {
     this.activeTokens.delete(token);
   }
