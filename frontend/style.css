@@ -54,6 +54,49 @@ body {
     font-family: var(--font-family);
 }
 
+.header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 1rem; 
+}
+.user-name-header {
+    margin: 0;
+    justify-self: center;
+}
+.header .btn {
+    justify-self: end;
+}
+
+/*login side*/
+.login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-height: 100vh;
+    padding-top: 12vh; 
+}
+.login-page .logo {
+    width: 220px; 
+    margin-bottom: 1rem;
+}
+.login-page .input {
+    width: 320px; 
+}
+.login-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem; 
+}
+
+
+/*home page*/
+.home-page {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
 
 
 
@@ -112,9 +155,114 @@ body {
     background-color: var(--button-tertiary-color-hover);
     color: black;
 }
-
+.arrow-button {
+    background: none;
+}
+.back-arrow {
+    background: none;
+}
 
 img {
     max-width: 100%;
     display: block;
+}
+.logo {
+    width: 120px; 
+    cursor: pointer;
+    justify-self: start; 
+}
+
+
+.input {
+    
+}
+.search-bar {
+    margin: 0 auto;
+    width: 500px;
+    max-width: 90%;
+    display: flex; 
+    gap: 1rem; 
+    align-items: center; 
+}
+
+.suggestion-list {
+
+}
+.suggestion-item {
+   cursor: pointer;
+}
+.suggestion-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+/*cards */
+
+.sow-card {
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 20px;
+    padding: 1rem;
+    margin: 1rem;
+    cursor: pointer;
+}
+.sow-card:hover {
+    transform: translateY(-0.5px);
+}
+.pen-card {
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 20px;
+    padding: 1rem;
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.barn-card {
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 20px;
+    padding: 1rem;
+    margin: 1rem;
+    cursor: pointer;
+}
+
+
+/*progress bar styling*/
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.15); 
+    border-radius: 999px; 
+    overflow: hidden; 
+}
+.progress-fill {
+    height: 100%;
+    transition: width 0.3s ease, background-color 0.3s ease; 
+}
+.progress-text {
+
+}
+
+
+
+
+.select-dropdown {
+   
+}
+
+.dropdown-form {
+    
+}
+
+/*tilføj gris side*/
+.add-sow-page{
+
 }
