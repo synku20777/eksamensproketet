@@ -3,7 +3,7 @@
 
 import { PenCard } from "../molecules/PenCard.js";
 import { Header } from "../molecules/header.js";
-import { Button } from "../atoms/button.js";
+import { Button } from "../atoms/buttons.js";
 import { BackArrow } from "../atoms/BackArrow.js";
 import { SearchBar } from "../molecules/searchbar.js";
 

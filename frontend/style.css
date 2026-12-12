@@ -45,7 +45,7 @@ body {
         linear-gradient(
             rgba(0, 0, 0, 0.5), 
             rgba(0, 0, 0, 0.5)
-        ), url("img/green-wheat-field-sunrise.jpg");
+        ), url("/img/pexels-boys-in-bristol-smokz-1902928-14686286.jpg");
     
     background-size: cover; 
     background-position:center; 
@@ -78,8 +78,8 @@ body {
     padding-top: 12vh; 
 }
 .login-page .logo {
-    width: 220px; 
-    margin-bottom: 1rem;
+    width: 100px; 
+    margin-bottom: 3rem;
 }
 .login-page .input {
     width: 320px; 
@@ -89,6 +89,21 @@ body {
     flex-direction: column;
     gap: 0.5rem; 
 }
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content; 
+    max-width: 90%;
+    padding: 2rem; 
+    border-radius: 20px;
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+}
 
 
 /*home page*/
@@ -97,6 +112,84 @@ body {
     flex-direction: column;
     gap: 2rem;
 }
+
+/*opret bruger page*/
+.opret-bruger-page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    
+}
+.opret-bruger-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 700px; 
+    min-width: 400px; 
+    max-width: 90%;
+    padding: 2rem; 
+    border-radius: 20px;
+    background: var(--glass-background);
+    border: var(--glass-border);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+     -webkit-backdrop-filter: var(--glass-blur);
+}
+.role-container{
+    display:flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+
+}
+.owner-section{
+    width: 100%;
+    display: flex; 
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+}
+.barn-container{
+    display: flex; 
+    flex-direction: column;
+    gap: 1rem;
+}
+.add-sow-section{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1rem;
+}
+.employee-section{
+    width: 350px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 016px;
+   
+}
+
+.credential-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+/*.owner-section button, .addsow-section button {
+    width: 200px;
+}*/
+
+
+
+
 
 
 
@@ -120,12 +213,14 @@ body {
     backdrop-filter: var(--glass-button-blur);
     -webkit-backdrop-filter: var(--glass-button-blur);
     border-radius: 3px;
+    border: black 1.2px solid;
     padding: 5px 10px;
     transition: 0.3s ease;
     
+    
 }
 .btn:focus {
-    outline: 1.2px solid rgb(0, 0, 0);
+    outline: 1.2px solid rgb(52, 56, 248);
    
 }
 .btn:hover {
@@ -155,11 +250,15 @@ body {
     background-color: var(--button-tertiary-color-hover);
     color: black;
 }
+/*icons*/
 .arrow-button {
     background: none;
 }
 .back-arrow {
     background: none;
+}
+.close-icon {
+
 }
 
 img {
@@ -233,6 +332,31 @@ img {
     margin: 1rem;
     cursor: pointer;
 }
+/*selected barn card*/
+.selected-barn-card {
+    background: var(--glass-background);
+    border: 2px solid var(--button-primary-color);
+    box-shadow: var(--glass-box-shadow);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 20px;
+    padding: 1rem;
+    margin: 1rem;
+    cursor: pointer;
+}
+.selected-barn-card-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+.pen-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+}
 
 
 /*progress bar styling*/
@@ -265,4 +389,12 @@ img {
 /*tilføj gris side*/
 .add-sow-page{
 
+}
+
+/*forms*/
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem; 
+    width: 350px;
 }

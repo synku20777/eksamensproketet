@@ -2,8 +2,8 @@
 //siden hvor de kan tilføje nye grise. 
 
 import { Header } from "../molecules/header.js";
-import { FormField } from "../molecules/inputForm.js";
-import { Button } from "../atoms/button.js";
+import { InputForm } from "../molecules/inputForm.js";
+import { Button } from "../atoms/buttons.js";
 import { DropDownForm } from "../molecules/dropdownForm.js";
 
 export function AddSowPage(barns=[], pens=[], userName, onLogout=null, onAdd=null, onCancel=null) {
@@ -15,11 +15,11 @@ export function AddSowPage(barns=[], pens=[], userName, onLogout=null, onAdd=nul
     const title = document.createElement("h1"); 
     title.textContent= "Tilføj ny so"; 
 
-    const nameField = FormField("Navn", "text", "Smørblomst"); 
+    const nameField = InputForm("Navn", "text", "Smørblomst"); 
 
-    const tagField = FormField("ID", "text", "0332"); 
+    const tagField = InputForm("ID", "text", "0332"); 
 
-    const ageField = FormField("Alder", "number", "2"); 
+    const ageField = InputForm("Alder", "number", "2"); 
 
     const barnNames = barns.map(barn=>barn.name); 
     const barnField= DropDownForm("Stalde", barnNames); 

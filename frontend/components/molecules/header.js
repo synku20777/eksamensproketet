@@ -2,7 +2,7 @@
 //header
 //husk at skrive ind når vi har hvordan man får username
 import { Logo } from "../atoms/logo.js";
-import { Button } from "../atoms/button.js";
+import { Button } from "../atoms/buttons.js";
 
 export function Header (userName, onLogout) {
     const header = document.createElement("header"); 
